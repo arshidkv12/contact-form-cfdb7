@@ -8,7 +8,7 @@ Author URI: http://ciphercoin.com/
 Text Domain: contact-form-cfdb7
 License: GPL v2 or later
 Domain Path: /languages/
-Version: 1.4.0
+Version: 1.4.4
 */
 
 define('CFDB7_PLUGIN_FILE', __FILE__ );
@@ -112,7 +112,7 @@ function cfdb7_before_send_mail( $form_tag ) {
     $submission   = WPCF7_Submission::get_instance();
     $contact_form = $submission->get_contact_form();
     $tags_names   = array();
-    $strict_keys  = apply_filters('cfdb7_strict_keys', false);  
+    $strict_keys  = apply_filters('cfdb7_strict_keys', true);  
 
     if ( $submission ) {
 

@@ -3,8 +3,8 @@ Contributors: arshidkv12
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=H5F3Z6S3MNTXA&lc=IN&item_name=wp%2dlogin%2dlimit&amount=5%2e00&currency_code=USD&button_subtype=services&bn=PP%2dBuyNowBF%3abtn_buynowCC_LG%2egif%3aNonHosted
 Tags: cf7, contact form 7, contact form 7 db, cf7 database, wpcf7
 Requires at least: 4.8
-Tested up to: 7.0
-Stable tag: 1.4.0
+Tested up to: 7.1
+Stable tag: 1.4.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.0
@@ -27,6 +27,13 @@ By simply installing the plugin, it will automatically begin to capture form sub
 * Developer friendly & easy to customize
 * Display all created contact form 7 form list.
 * Export CF7 DB (CF7 Database - cf7db) data in CSV file
+
+## 🤝 Real Human Support
+
+Need help? Contact us anytime.
+
+* 📧 **Email:** [support@ciphercoin.com](mailto:support@ciphercoin.com)
+* 💬 **Live Chat:** [ciphercoin.com](https://ciphercoin.com)
 
 = Form Email Testing Tool =
 * [MailMug - SMTP Sandbox](https://mailmug.net) 
@@ -74,6 +81,10 @@ To change the CSV delimiter to a semicolon, go to WP Admin > Contact Forms > Set
 1. Admin
 
 == Changelog ==
+
+= 1.4.2 =
+Fixed an issue with array values in form submissions.
+Fixed PHP 8.4+ deprecation warnings in CSV exports.
 
 = 1.4.0 =
 Settings page is added
